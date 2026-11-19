@@ -1,0 +1,83 @@
+/*
+ * Data layout of the entry cache rollback context (cache_txn)
+ * Source: ldap/servers/slapd/back-ldbm/cache.c, back-ldbm.h
+ *
+ * Render with:  dot -Tsvg cache_txn.dot -o cache_txn.svg
+ */
+digraph cache_txn {
+    graph [rankdir=TB, fontname="Helvetica", fontsize=11, nodesep=0.4, ranksep=0.8,
+           label="cache_txn data layout (starting from the thread local cache_txn_cur)", labelloc=t];
+    node  [shape=record, fontname="Helvetica", fontsize=10];
+    edge  [fontname="Helvetica", fontsize=9];
+
+    /* ---------------- Thread context ---------------- */
+    subgraph cluster_thread {
+        label="Worker thread (connection_threadmain)";
+        style=rounded; color=gray40;
+
+        tls [label="{static __thread\ncache_txn_cur|cache_txn_ctx *}", style=filled, fillcolor="#fff3c4"];
+
+        subgraph cluster_stack {
+            label="Stack frame of the parent update operation\n(ldbm_back_add / modify / delete / modrdn, parent_op == 1)";
+            style=dashed; color=gray50;
+            ctx [label="{cache_txn_ctx cache_txn|<tag> uint64_t tag\n(0: not started; from cache_txn_last_tag)|<changed> cache_txn_changed *changed}",
+                 style=filled, fillcolor="#dbeafe"];
+        }
+
+        nested [label="{Nested internal operations\n(betxn plugins, same thread)|parent_op == 0: no cache_txn_begin/end,\nshare cache_txn_cur}", shape=record, style="dashed", color=gray50];
+    }
+
+    gtag [label="{static uint64_t\ncache_txn_last_tag|atomically incremented\nby cache_txn_begin()}", style=filled, fillcolor="#fff3c4"];
+
+    /* ---------------- Per cache change records ---------------- */
+    ch1 [label="{<h> cache_txn_changed|<next> next|<saved> cache_txn_saved *saved|<cache> struct cache *cache|type = CACHE_TYPE_ENTRY}",
+         style=filled, fillcolor="#dcfce7"];
+    ch2 [label="{<h> cache_txn_changed|<next> next|<saved> saved = NULL\n(not used for the dn cache)|<cache> struct cache *cache|type = CACHE_TYPE_DN}",
+         style=filled, fillcolor="#dcfce7"];
+    chnull [label="NULL", shape=plaintext];
+
+    /* ---------------- Saved pinned entries ---------------- */
+    sv1 [label="{<h> cache_txn_saved|<next> next|<e> struct backentry *e\n(reference held: ep_refcnt++)}", style=filled, fillcolor="#fde2e2"];
+    sv2 [label="{<h> cache_txn_saved|<next> next|<e> struct backentry *e}", style=filled, fillcolor="#fde2e2"];
+    svnull [label="NULL", shape=plaintext];
+
+    old1 [label="{<h> struct backentry (saved pinned entry)|ep_state: DELETED (out of the hashes)\nPINNED cleared|ep_owner != tag (committed data)|ep_refcnt \>= 1 (saved ref)}",
+          style=filled, fillcolor="#f3f4f6"];
+    old2 [label="{<h> struct backentry (saved pinned entry)|...}", style=filled, fillcolor="#f3f4f6"];
+
+    /* ---------------- Caches ---------------- */
+    subgraph cluster_inst {
+        label="ldbm_instance";
+        style=rounded; color=gray40;
+        ecache [label="{<h> struct cache inst_cache\n(entry cache)|<dn> c_dntable|<id> c_idtable|c_pinned_ctx|c_mutex}", style=filled, fillcolor="#ede9fe"];
+        dcache [label="{<h> struct cache inst_dncache\n(dn cache)|<id> c_idtable|c_mutex}", style=filled, fillcolor="#ede9fe"];
+    }
+
+    owned_e [label="{struct backentry (owned)|ep_owner == tag\n(cache_add_tentative / cache_replace)}", style=filled, fillcolor="#fef9c3"];
+    owned_d [label="{struct backdn (owned)|ep_owner == tag\n(cache_replace)}", style=filled, fillcolor="#fef9c3"];
+
+    /* ---------------- Edges ---------------- */
+    tls -> ctx [label="cache_txn_begin(&cache_txn)"];
+    nested -> tls [style=dashed, arrowhead=none, label="reads"];
+    gtag -> ctx:tag [style=dashed, label="tag ="];
+
+    ctx:changed -> ch1:h;
+    ch1:next -> ch2:h [label="next"];
+    ch2:next -> chnull;
+
+    ch1:saved -> sv1:h;
+    sv1:next -> sv2:h [label="next"];
+    sv2:next -> svnull;
+    sv1:e -> old1:h;
+    sv2:e -> old2:h;
+
+    ch1:cache -> ecache:h;
+    ch2:cache -> dcache:h;
+
+    ecache:id -> owned_e [style=dotted, label="hash chain"];
+    dcache:id -> owned_d [style=dotted, label="hash chain"];
+
+    owned_e -> old1:h [style=dashed, color=firebrick, fontcolor=firebrick,
+                       label="cache_txn_abort:\nswapped back\n(entrycache_replace)\nor re-hashed\n(cache_txn_restore_removed)"];
+    owned_e -> ctx:tag [style=dotted, color=gray50, arrowhead=none, label="ep_owner == tag:\nevicted by flush_hash"];
+}
