@@ -4,6 +4,18 @@ title: "Release Notes"
 
 # Release Notes
 ========================================================================
+- [389 Directory Server 3.4.1](release-3-4-1.html) *(December 1, 2026)*
+- [389 Directory Server 3.3.2](release-3-3-2.html) *(December 1, 2026)*
+- [389 Directory Server 3.2.4](release-3-2-4.html) *(December 1, 2026)*
+- [389 Directory Server 3.1.6](release-3-1-6.html) *(December 1, 2026)*
+- [389 Directory Server 3.0.8](release-3-0-8.html) *(December 1, 2026)*
+- [389 Directory Server 2.9.2](release-2-9-2.html) *(December 1, 2026)*
+- [389 Directory Server 2.8.3](release-2-8-3.html) *(December 1, 2026)*
+- [389 Directory Server 2.6.4](release-2-6-4.html) *(December 1, 2026)*
+- [389 Directory Server 2.4.8](release-2-4-8.html) *(December 1, 2026)*
+- [389 Directory Server 2.2.12](release-2-2-12.html) *(December 1, 2026)*
+- [389 Directory Server 1.4.3.42](release-1-4-3-42.html) *(December 1, 2026)*
+- [389 Directory Server 1.3.11.3](release-1-3-11-3.html) *(December 1, 2026)*
 - [389 Directory Server 3.3.1](release-3-3-1.html) *(September 7, 2026)*
 - [389 Directory Server 3.3.0](release-3-3-0.html) *(June 3, 2026)*
 - [389 Directory Server 3.2.2](release-3-2-2.html) *(June 3, 2026)*

@@ -17,10 +17,17 @@ The idm-console-framework is not under 389/ it is at **git://git@pagure.io/idm-c
 
 The source code is produced by GitHub Release action: <https://github.com/389ds/389-ds-base/blob/main/.github/workflows/release.yml>
 
+### 389 Directory Server 3.4
+
+|Source tarball|git module|git tag|More Info|SHA512SUM|
+|--------------|----------|-------|---------|---------|
+|[389-ds-base-3.4.1.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.4.1/389-ds-base-3.4.1.tar.bz2)|389-ds-base.git|389-ds-base-3.4.1|[Building](building.html)|8a98b4158ba7096645a0c5fdcf7d8e751f149751b043fec057b4c6f4c1ff0ce3ee7f375b2ce386a03b121ceb4d1d746dbcc02bce19307b4bf6c8d2f12b17b8d0|
+
 ### 389 Directory Server 3.3
 
 |Source tarball|git module|git tag|More Info|SHA512SUM|
 |--------------|----------|-------|---------|---------|
+|[389-ds-base-3.3.2.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.3.2/389-ds-base-3.3.2.tar.bz2)|389-ds-base.git|389-ds-base-3.3.2|[Building](building.html)|026a2afc62ee98cb178f93c501785cb965e768ce532dfee87f9eb33d117270b7d53adab9d85861656f3bcd5b8d91b1279f20b6c8b239c2dcc1e782eac56d1c28|
 |[389-ds-base-3.3.1.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.3.1/389-ds-base-3.3.1.tar.bz2)|389-ds-base.git|389-ds-base-3.3.1|[Building](building.html)|4118de0cc590e80ed58ffdc6504fb8645ac2996139f32c49d314b55e9bd2fbccf651af177b15bcd37b39e9acc6fb43835654ca11b761fc2d45f5e571e56704a5|
 |[389-ds-base-3.3.0.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.3.0/389-ds-base-3.3.0.tar.bz2)|389-ds-base.git|389-ds-base-3.3.0|[Building](building.html)|e543952bf9471d08d6aa1ca08ebbb13421084ae552de10fba592e11d2980f5ef44058de985c56012e16ab8cee02841c6982047af65abba34fecea3b0a999a3d9|
 
@@ -28,6 +35,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA256SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-3.2.4.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.2.4/389-ds-base-3.2.4.tar.bz2)|389-ds-base.git|389-ds-base-3.2.4|[Building](building.html)|f05cefd64e781045689e4c2b1a83239be524af1b72cfc6fe5ce6e42b1043123ac890d7cb94c93df2d14135e8876ce3da2d338a448030f620d71f735010743ed1|
 |[389-ds-base-3.2.3.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.2.3/389-ds-base-3.2.3.tar.bz2)|389-ds-base.git|389-ds-base-3.2.3|[Building](building.html)|00ebbe44a3c055c1049ddef0b47eb3dde1f70a05febfb7632f3a7164be5f44e788d156fcac7902b22462d60cf5f1034ce52f94244b1344a559258388767cc158|
 |[389-ds-base-3.2.2.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.2.2/389-ds-base-3.2.2.tar.bz2)|389-ds-base.git|389-ds-base-3.2.2|[Building](building.html)|392d20bd016aa47884de256085c8bc74649559f81c9b8f44eca92766c6b1ee852aea19e11712476dd01a19ae5a243d6e5f30443fdc2a4c90268231d6c2a1b85f|
 |[389-ds-base-3.2.1.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.2.1/389-ds-base-3.2.1.tar.bz2)|389-ds-base.git|389-ds-base-3.2.1|[Building](building.html)|eb3c47ce971bdf17fa13355e222a34cb0358e93d2de48a02591db28e6559f64f948ea8a114c0d218545b69b591503b169e73ca5156966e3908f5a670356214af|
@@ -37,6 +45,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA512SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-3.1.6.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.1.6/389-ds-base-3.1.6.tar.bz2)|389-ds-base.git|389-ds-base-3.1.6|[Building](building.html)|ce9f8e8086b392e1cae317e3d485062077c683e21d64e8e0699ff35a4ec3d2255cfa4809db52d4de69ebf6c569ef7b2006a9f44c93ff62782de2b80a5c0a0835|
 |[389-ds-base-3.1.5.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.1.5/389-ds-base-3.1.5.tar.bz2)|389-ds-base.git|389-ds-base-3.1.5|[Building](building.html)|00b3abeab03b256907999082f62261831908717e380131ec4782cc8e35f9322baac72a6d760b9877b88c570f16bc6586cb302b35aa0c9c38a8b7b076febcbaf5|
 |[389-ds-base-3.1.4.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.1.4/389-ds-base-3.1.4.tar.bz2)|389-ds-base.git|389-ds-base-3.1.4|[Building](building.html)|17de77a02c848dbb8d364e7bab529726b4c32e466f47d5c2a5bba8d8b55e2a56e2b743a2efa4f820c935b39f770a621146a42443e4f171f8b14c68968155ee2c|
 |[389-ds-base-3.1.3.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.1.3/389-ds-base-3.1.3.tar.bz2)|389-ds-base.git|389-ds-base-3.1.3|[Building](building.html)|bd15c29dba5209ed828a2534e51fd000fdd5d32862fd07ea73339e73489b3c79f1991c91592c75dbb67384c696a03c82378f156bbea594e2e17421c95ca4c6be|
@@ -47,6 +56,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA512SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-3.0.8.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.0.8/389-ds-base-3.0.8.tar.bz2)|389-ds-base.git|389-ds-base-3.0.8|[Building](building.html)|9a5d46ed71caedd289fe631761677d21304d2e070d630c6338ddec4c6be2cb30f1783527843bb560a63ea0b395b3c77004a5ba3ded08f675c9f66c67523363fa|
 |[389-ds-base-3.0.7.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.0.7/389-ds-base-3.0.7.tar.bz2)|389-ds-base.git|389-ds-base-3.0.7|[Building](building.html)|9d3d33ae572d3f1869c1bd32f4435b3b7f887b4091f02153c867ffe4b6a7c7877bd9102b5088767b967d2624f122017f06aec0e69d9a327952cfc18305f49deb|
 |[389-ds-base-3.0.6.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.0.6/389-ds-base-3.0.6.tar.bz2)|389-ds-base.git|389-ds-base-3.0.6|[Building](building.html)|9091da9229f20446357fd713f4177a885faa3fb4f83fc7806bdd0590f959dd02e6ebb8bb4e573b19537efeb3cef96f43eedab565b98b2d155055ea579f09b474|
 |[389-ds-base-3.0.5.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-3.0.5/389-ds-base-3.0.5.tar.bz2)|389-ds-base.git|389-ds-base-3.0.5|[Building](building.html)|3f62e98779dcc6e3997846e6303622a76e34c6f290c4967ba54b708a9d3ac85216e96e88f744e7fda18133a509d4f7c18969b3836b88359a10886fb1182c3d1b|
@@ -59,6 +69,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA256SUM|
 |--------------|----------|-------|---------|---------|
+|[389-ds-base-2.9.2.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.9.2/389-ds-base-2.9.2.tar.bz2)|389-ds-base.git|389-ds-base-2.9.2|[Building](building.html)|cd86aad22bdd3fec71a4e5a21afc0dc5aaff08c3f997b365f1ce1c104d83ea806c0b747412fb5629696db1c534e4e0c1884ae389dcbe5a16d5f637ba0b6ccf95|
 |[389-ds-base-2.9.1.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.9.1/389-ds-base-2.9.1.tar.bz2)|389-ds-base.git|389-ds-base-2.9.1|[Building](building.html)|1a7116721ff3eaa8d27b48551bc9e66be1631ff1bf5b3c7b813fe2e0343028b61d927f794285d2d5866c1439bd9f22b774c10a852bc6bfe55592db6ab9d73ffd|
 |[389-ds-base-2.9.0.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.9.0/389-ds-base-2.9.0.tar.bz2)|389-ds-base.git|389-ds-base-2.9.0|[Building](building.html)|7bbc25185a4df5624a4ec8c3c79c78eecdce03e21548bc7f906263aae5815b3fd464d05d38a2540f378a1085c8b740660b908a82757f4e839928932dcf7da8d0|
 
@@ -66,6 +77,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA256SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-2.8.3.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.8.3/389-ds-base-2.8.3.tar.bz2)|389-ds-base.git|389-ds-base-2.8.3|[Building](building.html)|4f2222ac712ba97beaf74176c596b1009e76b34f2b399919cfee02ce6deb96a5d6e0184bf991772d6a0e114d5f5b35dc62a7f79b681f881bdca667638efe77e4|
 |[389-ds-base-2.8.2.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.8.2/389-ds-base-2.8.2.tar.bz2)|389-ds-base.git|389-ds-base-2.8.2|[Building](building.html)|dd891191f2f91cd340b1aa178334069ed3f63e2b079f52489038cdc34384763246d431771588f42800d4bec38032cf29ac9083d54c3703eb22b90cc8aa96c2a3|
 |[389-ds-base-2.8.1.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.8.1/389-ds-base-2.8.1.tar.bz2)|389-ds-base.git|389-ds-base-2.8.1|[Building](building.html)|e9617b7403c567ce41191aae9fe82dca2b972673afacfcf1fdfdbef9d5583e28bb7842d7d896e2eecf69aac070399ab9392024607052e0d88fc9a45aa67e213b|
 |[389-ds-base-2.8.0.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.8.0/389-ds-base-2.8.0.tar.bz2)|389-ds-base.git|389-ds-base-2.8.0|[Building](building.html)|82da95b0e959967ac818b55268826434773ee95793e1f36bc79c7dba717990ae|
@@ -80,6 +92,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA512SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-2.6.4.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.6.4/389-ds-base-2.6.4.tar.bz2)|389-ds-base.git|389-ds-base-2.6.4|[Building](building.html)|122b3475b6276359b2dba7fc8b204591985d2eec779e90e886cf4f51aa831e08c07032bfc09c487ea1ce02dc17804d76d76df598ee888630585122955de77d66|
 |[389-ds-base-2.6.3.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.6.3/389-ds-base-2.6.3.tar.bz2)|389-ds-base.git|389-ds-base-2.6.3|[Building](building.html)|1299c58f98654ffcbc2a889d254c4351165b5867d8823d7dfc3543464509002641c38cf3da864bee8ea4bc4d3aeaa904b88d86504f057f98d55382fd3eb2976c|
 |[389-ds-base-2.6.2.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.6.2/389-ds-base-2.6.2.tar.bz2)|389-ds-base.git|389-ds-base-2.6.2|[Building](building.html)|18bf20f279879e84f9a3a3e5b0fb4a3d96157c5dcc32d9cb15ca5de29d4cb96b9ba69b098428bb98efa1fe4518089696cadebf1c2f5c0f749001863ebd2361c9|
 |[389-ds-base-2.6.1.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.6.1/389-ds-base-2.6.1.tar.bz2)|389-ds-base.git|389-ds-base-2.6.1|[Building](building.html)|98e4f5da43e77708fd88f51c39b7375caf1101df9387677266232aaacbe49a2f2657075d7539809936bedf5dc114cc0200406ade2617616c1687f6783bf95e16|
@@ -96,6 +109,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA512SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-2.4.8.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.4.8/389-ds-base-2.4.8.tar.bz2)|389-ds-base.git|389-ds-base-2.4.8|[Building](building.html)|eac0f57dc25c6800dbcdc876bd1041744f53f77122891cbe89f2cfaa78de2815a3b263b0a1bf5af47c88dd88c9e99ad7f59226c8956a02d297d0eff3c2b4fc38|
 |[389-ds-base-2.4.7.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.4.7/389-ds-base-2.4.7.tar.bz2)|389-ds-base.git|389-ds-base-2.4.7|[Building](building.html)|855e5ecb87fc235d4045ce4f2f34f00e806750feba1f7bc70fa7296cb29283ffd5a51f720537c74d7bc0d24cb103748f9a04e51c8e2c39ca0c7b28b2995b92b2|
 |[389-ds-base-2.4.6.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.4.6/389-ds-base-2.4.6.tar.bz2)|389-ds-base.git|389-ds-base-2.4.6|[Building](building.html)|3b2ba4b196e30adde5a3326cff4ec2cc37ccf2f63817b13015bafb96413e768d775ae2d32e3d304e78728483f3e654c06086e66635061dfc0da8ea77fcff4b6d|
 |[389-ds-base-2.4.5.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.4.5/389-ds-base-2.4.5.tar.bz2)|389-ds-base.git|389-ds-base-2.4.5|[Building](building.html)|452c2194bdbe6c4c87409469e33de6d134f3a839f329f67cd5e7d92bbc635c7914f76acc85bcdd8e68427234c1c5b00cee83b7f83f293f9df0666dca3dd38375|
@@ -122,6 +136,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA512SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-2.2.12.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.2.12/389-ds-base-2.2.12.tar.bz2)|389-ds-base.git|389-ds-base-2.2.12|[Building](building.html)|c7cca957ec4694c86dba3a57c1c58ac835e2d1adfb8995f1dd8f20eca05f01073142b56ab585711889f4937b9243d7fff99e57ff5ee407e84a5f0e790014efd8|
 |[389-ds-base-2.2.11.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-2.2.11/389-ds-base-2.2.11.tar.bz2)|389-ds-base.git|389-ds-base-2.2.11|[Building](building.html)|1985283f2b22519027e4423ce403990cd7da41f132e4e40472b7d1e8e6bc871e935ca123e9ab511dd2b7a24051465998c024b4a514a14351b2a4bf93a215cdde|
 |[389-ds-base-2.2.9.tar.bz2](https://github.com/389ds/389-ds-base/archive/389-ds-base-2.2.9.tar.gz)|389-ds-base.git|389-ds-base-2.2.9|[Building](building.html)|dbaec071a1ae2c7519b1bf47a73c576625b443f0832abf8017e1fc6492a6e236a15a4968bb512239e76decf974f78e9d098af810fb49d0767363afaf84981f45|
 |[389-ds-base-2.2.8.tar.bz2](https://github.com/389ds/389-ds-base/archive/389-ds-base-2.2.8.tar.gz)|389-ds-base.git|389-ds-base-2.2.8|[Building](building.html)|ee73212337e726ae1f82c6a5c0e8aa9f7fee2f9e698f087a1370740dfeee699974366f9e23794ed0166a1a5ae4e9bba21ee01a06121d6626b1b20800dbadc197|
@@ -201,6 +216,7 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 
 |Source tarball|git module|git tag|More Info|SHA512SUM|
 |--------------|----------|-------|---------|-------|
+|[389-ds-base-1.4.3.42.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-1.4.3.42/389-ds-base-1.4.3.42.tar.bz2)|389-ds-base.git|389-ds-base-1.4.3.42|[Building](building.html)|e42f2a993c0b505c451405ad17318673b0195b29396bb77720c8dfe9d1edc9d25ef71461164d6da218af1f492d2a789375c05e6429884602d913ceb4af672fae|
 |[389-ds-base-1.4.3.41.tar.bz2](https://github.com/389ds/389-ds-base/releases/download/389-ds-base-1.4.3.41/389-ds-base-1.4.3.41.tar.bz2)|389-ds-base.git|389-ds-base-1.4.3.41|[Building](building.html)|d00302225d40e067c1c16958eb798e02be32b352f527cb9e4b0cf08529a789099cb53cc508709a4c09ff2253bbeb5d07058c6f8cb25d562eca2ef80742bacc45|
 |[389-ds-base-1.4.3.23.tar.bz2](https://releases.pagure.org/389-ds-base/389-ds-base-1.4.3.23.tar.bz2)|389-ds-base.git|389-ds-base-1.4.3.23|[Building](building.html)|6084ef48e7665a3cbb2953be345bc96bdfe024297610719f2c5a788e9e99f5527702799dd17d5ee1f56fc588d862a51326633e656c0a76678f816da98c318cd0|
 |[389-ds-base-1.4.3.22.tar.bz2](https://releases.pagure.org/389-ds-base/389-ds-base-1.4.3.22.tar.bz2)|389-ds-base.git|389-ds-base-1.4.3.22|[Building](building.html)|5b4a5718dfd5c5334ac865bbd3e7ffaaabfe320cb74f056a2e0b3fda37998f65255afe5367a79bf6d69e969d997321c46b63d5f3fa121dbf30061454e00b1dc7|
@@ -305,6 +321,12 @@ The source code is produced by GitHub Release action: <https://github.com/389ds/
 |[389-ds-base-1.4.0.1.tar.bz2](https://releases.pagure.org/389-ds-base/389-ds-base-1.4.0.1.tar.bz2)|389-ds-base.git|389-ds-base-1.4.0.1|[Building](building.html)|fa4ea2ab3467ed14e8259d40dc2e5c2b0d1d42269929ff0a72ea7199043c0f1e|
 |[389-ds-base-1.4.0.0.tar.bz2](https://releases.pagure.org/389-ds-base/389-ds-base-1.4.0.0.tar.bz2)|389-ds-base.git|389-ds-base-1.4.0.0|[Building](building.html)|d557e44959ec9e11f08350c4d2a5753b05a2b1582c399a640f3359bca539ca79|
 
+
+### 389 Directory Server 1.3.11
+
+|Source tarball|git module|git tag|More Info|SHA512SUM|
+|--------------|----------|-------|---------|---------|
+|[389-ds-base-1.3.11.3.tar.gz](https://github.com/389ds/389-ds-base/archive/refs/tags/389-ds-base-1.3.11.3.tar.gz)|389-ds-base.git|389-ds-base-1.3.11.3|[Building](building.html)|6365d37866299fefb55959b7857c790ebbea1b6d46635e46d2aee2a2cf732a000488900f21f2e9286c1e3087c82e75296dd3b8fdc3fffb686e3c0701dc42fea0|
 
 ### 389 Directory Server 1.3.10 ###
 |Source tarball|git module|git tag|More Info|SHA512SUM|

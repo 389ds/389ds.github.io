@@ -68,6 +68,19 @@ We have moved our IRC channel **\#389** from *freenode* to **irc.libera.chat** (
 <br>
 
 <!-- Try to keep this list under 10 releases  -->
+- 2026-12-01: Released **389-ds-base [3.4.1](docs/389ds/releases/release-3-4-1.html)**
+- 2026-12-01: Released **389-ds-base [3.3.2](docs/389ds/releases/release-3-3-2.html)**
+- 2026-12-01: Released **389-ds-base [3.2.4](docs/389ds/releases/release-3-2-4.html)**
+- 2026-12-01: Released **389-ds-base [3.1.6](docs/389ds/releases/release-3-1-6.html)**
+- 2026-12-01: Released **389-ds-base [3.0.8](docs/389ds/releases/release-3-0-8.html)**
+- 2026-12-01: Released **389-ds-base [2.9.2](docs/389ds/releases/release-2-9-2.html)**
+- 2026-12-01: Released **389-ds-base [2.8.3](docs/389ds/releases/release-2-8-3.html)**
+- 2026-12-01: Released **389-ds-base [2.6.4](docs/389ds/releases/release-2-6-4.html)**
+- 2026-12-01: Released **389-ds-base [2.4.8](docs/389ds/releases/release-2-4-8.html)**
+- 2026-12-01: Released **389-ds-base [2.2.12](docs/389ds/releases/release-2-2-12.html)**
+- 2026-12-01: Released **389-ds-base [1.4.3.42](docs/389ds/releases/release-1-4-3-42.html)**
+- 2026-12-01: Released **389-ds-base [1.3.11.3](docs/389ds/releases/release-1-3-11-3.html)**
+- 2026-09-07: Released **389-ds-base [3.3.1](docs/389ds/releases/release-3-3-1.html)**
 - 2026-09-07: Released **389-ds-base [3.2.3](docs/389ds/releases/release-3-2-3.html)**
 - 2026-09-07: Released **389-ds-base [3.1.5](docs/389ds/releases/release-3-1-5.html)**
 - 2026-09-07: Released **389-ds-base [3.0.7](docs/389ds/releases/release-3-0-7.html)**
@@ -77,7 +90,6 @@ We have moved our IRC channel **\#389** from *freenode* to **irc.libera.chat** (
 - 2026-09-07: Released **389-ds-base [2.4.7](docs/389ds/releases/release-2-4-7.html)**
 - 2026-09-07: Released **389-ds-base [2.2.11](docs/389ds/releases/release-2-2-11.html)**
 - 2026-09-07: Released **389-ds-base [1.4.3.41](docs/389ds/releases/release-1-4-3-41.html)**
-- 2026-09-07: Released **389-ds-base [3.3.1](docs/389ds/releases/release-3-3-1.html)**
 - 2026-06-03: Released **389-ds-base [3.3.0](docs/389ds/releases/release-3-3-0.html)**
 - 2026-06-03: Released **389-ds-base [3.2.2](docs/389ds/releases/release-3-2-2.html)**
 - 2026-06-03: Released **389-ds-base [2.9.0](docs/389ds/releases/release-2-9-0.html)**
