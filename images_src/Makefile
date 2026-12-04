@@ -7,11 +7,12 @@ IMAGES= \
 	 ../images/query_opt_filter_complex_ig.svg \
 	 ../images/o_dmc_configuration_tree.svg \
 	 ../images/marks_dmc_tree.svg \
-	 ../images/cow_btree_1.svg \
-	 ../images/cow_btree_2.svg \
-	 ../images/cow_btree_3.svg \
 	 ../images/ansible_1.svg \
 	 ../images/ansible_2.svg \
+	 ../images/cache_txn.svg \
+	 ../images/cow_btree_1.svg \
+	 ../images/cow_btree_3.svg \
+	 ../images/cow_btree_2.svg \
      $(END)
 
 
